@@ -10,9 +10,15 @@ Imports all models from a .wimdo file. The corresponding .wismt and .chr or .arc
 ### Xenoblade Map (.wismhd)
 Imports all the models from a .wismhd file. The corresponding .wismda file should be in the same folder. Map files can use a lot of temporary memory while importing due decoding all the image textures. It's recommended to have 16-32 GB of system memory for best performance. Systems with 8 GB should still work but may experience very slow import times for larger maps. This should hopefully be improved somewhat in future releases. 
 
+### Xenoblade Model (.camdo)
+Imports all models from a Xenoblade Chronicles X .camdo file. The corresponding .casmt should be in the same folder.
+
 ## Export
 ### Xenoblade Model (.wimdo)
 Exports the currently selected armature and meshes as a .wimdo model. The path for the original .wimdo model is required to allow for preserving model data that can't be generated yet on export. This feature is very experimental and will only work properly for some static meshes. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
+
+## Images
+Importing provides the option to either use packed images in the Blender file or export the images to an external folder. Use the packed option to make the Blender file easier to share with others. Packed textures use more memory and will import slower. For stages, it's strongly recommended to leave image packing unchecked and specify a folder to generate PNG image files. Saving images to a folder will use less memory and import much faster.
 
 ## Materials
 xenoblade_blender creates Blender materials for each of the materials in an imported model or map. This includes assigning materials to the appropriate Blender Principled BSDF inputs and splitting and assigning individual RGBA channels. Channel splitting requires the texture to have assignment information in the shader database. xenoblade_blender will also generate nodes to split and assign the RGBA channels for textures with assignment information in the shader database. 
