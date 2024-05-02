@@ -8,7 +8,7 @@ Imports all animations from the selected .mot file. Import the wimdo model first
 Imports all models from all of the selected .wimdo files. The corresponding .wismt and .chr or .arc files should be in the same folder. Make sure to select the appropriate game version to ensure that materials can assign the appropriate channels to the principled BSDF based on the decompiled shader data. 
 
 ### Xenoblade Map (.wismhd)
-Imports all the models from a .wismhd file. The corresponding .wismda file should be in the same folder. Map files can use a lot of temporary memory while importing due decoding all the image textures. It's recommended to have 16-32 GB of system memory for best performance. Systems with 8 GB should still work but may experience very slow import times for larger maps. This should hopefully be improved somewhat in future releases. 
+Imports all the models from a .wismhd file. The corresponding .wismda file should be in the same folder. Map files can use a lot of temporary memory while importing due decoding all the image textures. Packing textures on import may require 16-32 GB of system memory for best performance. Specify an image folder and leave texture packing unchecked for better performance and memory usage.
 
 ### Xenoblade Model (.camdo)
 Imports all models from all of the selected Xenoblade Chronicles X .camdo files. The corresponding .casmt files should be in the same folder.
