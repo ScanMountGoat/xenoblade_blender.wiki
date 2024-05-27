@@ -1,5 +1,7 @@
 Welcome to the xenoblade_blender wiki!
 
+This addon provides [import](Import) and [export](Export) operations for various Xenoblade rendering file formats accessible in Blender under the File > Import and File > Export menus.
+
 ## Images
 Importing provides the option to either use packed images in the Blender file or export the images to an external folder. Use the packed option to make the Blender file easier to share with others. Packed textures use more memory and will import slower. For stages, it's strongly recommended to leave image packing unchecked and specify a folder to generate PNG image files. Saving images to a folder will use less memory and import much faster.
 
