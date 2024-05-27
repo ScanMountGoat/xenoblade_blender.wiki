@@ -15,7 +15,7 @@ Imports all models from all of the selected Xenoblade Chronicles X .camdo files.
 
 ## Export
 ### Xenoblade Model (.wimdo)
-Exports the currently selected armature and meshes as a .wimdo model. The path for the original .wimdo model is required to allow for preserving model data that can't be generated yet on export. This feature is very experimental and will only work properly for some static meshes. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
+Exports the currently selected armature and meshes as a .wimdo model. The path for the original .wimdo model is required to allow for preserving model data that can't be generated yet on export. This feature is very experimental and will not work properly for all models yet. A number of skinned and static meshes from Xenoblade 2 and Xenoblade 3 have already been successfully exported to work in game. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
 
 ## Images
 Importing provides the option to either use packed images in the Blender file or export the images to an external folder. Use the packed option to make the Blender file easier to share with others. Packed textures use more memory and will import slower. For stages, it's strongly recommended to leave image packing unchecked and specify a folder to generate PNG image files. Saving images to a folder will use less memory and import much faster.
