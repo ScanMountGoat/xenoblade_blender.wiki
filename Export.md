@@ -1,7 +1,7 @@
 ## Xenoblade Model (.wimdo)
 Exports the currently selected armature and meshes as a .wimdo model. The path for the original .wimdo model is required to allow for preserving model data that can't be generated yet on export. 
 
-### Vertex Groups and Weights
+### Skin Weights
 The model format has a limit of 4 weights per vertex. This can be enforced in Blender using Mesh > Weights > Limit Total in Edit Mode. Weights will be normalized on export, so there is no need to normalize weights within Blender.
 
 ### Limitations
