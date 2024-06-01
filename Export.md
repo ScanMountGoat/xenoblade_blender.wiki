@@ -2,7 +2,9 @@
 Exports the currently selected armature and meshes as a .wimdo model. The path for the original .wimdo model is required to allow for preserving model data that can't be generated yet on export. 
 
 ### Limitations
-This feature is very experimental and will not work properly for all models yet. A number of skinned and static meshes from Xenoblade 2 and Xenoblade 3 have already been successfully exported to work in game. Some models may require importing all meshes for exporting to work properly. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
+This feature is very experimental and will not work properly for all models yet. A number of skinned and static meshes from Xenoblade 2 and Xenoblade 3 have already been successfully exported to work in game. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
+
+Some models may require importing all meshes for exporting to work properly. Some character costume models for Xenoblade 3 will cause massive FPS issues in game. These issues will hopefully be resolved for the next release.
 
 ### Mesh Naming
 Blender meshes are assigned the index of the original mesh in the .wimdo model on import. The addon uses these indices to assign undocumented fields from the original mesh at that index on export. This can reduce the risk of crashes in game after exporting. If this behavior is not desired, simply delete the prefix from the mesh name in Blender. The values after the prefix like the material name are ignored, so names like "0" are equivalent to "0.body" for exporting.
