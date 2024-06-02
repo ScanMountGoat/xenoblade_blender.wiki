@@ -3,6 +3,8 @@ Exports the currently selected armature and meshes as a .wimdo model.
 
 The path for the original .wimdo model is required to allow for preserving model data that can't be generated yet on export. Newer versions of the addon store the path used for importing in an `original_wimdo` custom property for the armature on import to avoid needing to specify it for each export operation.
 
+Edit the model textures in the .wimdo model using [xc3_tex](https://github.com/ScanMountGoat/xc3_lib/releases).
+
 ### Skin Weights
 The model format has a limit of 4 weights per vertex. This can be enforced in Blender using Mesh > Weights > Limit Total in Edit Mode. Weights will be normalized on export, so there is no need to normalize weights within Blender.
 
