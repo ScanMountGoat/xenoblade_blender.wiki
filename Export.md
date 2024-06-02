@@ -15,4 +15,6 @@ Updating a model export to use a newer addon version will typically only require
 ### Limitations
 This feature is experimental and may not work properly for all models. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
 
-Meshes should be split by material since meshes can only have a single material in game. Meshes should be split by UVs or any additional attributes like normals. All meshes should consist only of triangles. All transforms should and all modifiers other than the armature modifier should be applied before exporting. These limitations will be handled automatically in a future release.
+Xenoblade 3 models are missing additional mesh passes using the default import settings, so exported models will not have the transition wipe effect used on the character menu. Not including _speff meshes doesn't appear to have any negative impact on gameplay.
+
+Meshes should be split by material since meshes can only have a single material in game. Meshes should be split by UVs or any additional attributes like normals. All meshes should consist only of triangles. All transforms and all modifiers other than the armature modifier should be applied before exporting. These limitations will be handled automatically in a future release.
