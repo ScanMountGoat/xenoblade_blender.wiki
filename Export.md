@@ -14,6 +14,4 @@ Blender meshes are assigned the index of the original mesh in the .wimdo model o
 Updating a model export to use a newer addon version will typically only require updating the addon and then exporting the scene again. If the Blender scene has been lost or is no longer compatible with the latest addon version, import the exported wimdo with the latest version and export again using the wimdo export file as the original wimdo path. This will preserve as much of the data as possible while still applying any new improvements or fixes from the latest version of the addon. Make sure the original .arc or .chr file is in the same folder.
 
 ### Limitations
-This feature is very experimental and will not work properly for all models yet. A number of skinned and static meshes from Xenoblade 2 and Xenoblade 3 have already been successfully exported to work in game. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
-
-Some models may require importing all meshes for exporting to work properly. Some character costume models for Xenoblade 3 will cause massive FPS issues in game. These issues will hopefully be resolved for the next release.
+This feature is experimental and may not work properly for all models. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
