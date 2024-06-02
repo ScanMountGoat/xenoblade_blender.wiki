@@ -6,9 +6,6 @@ The path for the original .wimdo model is required to allow for preserving model
 ### Skin Weights
 The model format has a limit of 4 weights per vertex. This can be enforced in Blender using Mesh > Weights > Limit Total in Edit Mode. Weights will be normalized on export, so there is no need to normalize weights within Blender.
 
-### Meshes
-Meshes should be split by material since meshes can only have a single material in game. Meshes should be split by UVs or any additional attributes like normals. All meshes should consist only of triangles. All transforms should and all modifiers other than the armature modifier should be applied before exporting. These limitations will be handled automatically in a future release.
-
 ### Mesh Naming
 Blender meshes are assigned the index of the original mesh in the .wimdo model on import. The addon uses these indices to assign undocumented fields from the original mesh at that index on export. This can reduce the risk of crashes in game after exporting. If this behavior is not desired, simply delete the prefix from the mesh name in Blender. The values after the prefix like the material name are ignored, so names like "0" are equivalent to "0.body" for exporting.
 
@@ -17,3 +14,5 @@ Updating a model export to use a newer addon version will typically only require
 
 ### Limitations
 This feature is experimental and may not work properly for all models. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
+
+Meshes should be split by material since meshes can only have a single material in game. Meshes should be split by UVs or any additional attributes like normals. All meshes should consist only of triangles. All transforms should and all modifiers other than the armature modifier should be applied before exporting. These limitations will be handled automatically in a future release.
