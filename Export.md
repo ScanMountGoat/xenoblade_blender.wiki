@@ -26,6 +26,6 @@ Materials cannot be edited in any way due to materials being linked to compiled 
 
 Skeleton edits are not supported like transforming, adding, or deleting bones.
 
-The armature transform is not applied on export. When parenting new meshes, zero the rotation on the armature, parent the mesh, apply any transforms on the mesh, and set the armature rotation back to 90 degrees. This will be simplified in a future release.
+The armature's rotation is not applied on export. When parenting new meshes, zero the rotation on the armature, parent the mesh, apply any transforms on the mesh, and set the armature rotation back to 90 degrees. This will be simplified in a future release.
 
 Meshes should be split by material since meshes can only have a single material in game. Meshes should be split by UVs or any additional attributes like normals. All meshes should consist only of triangles. All transforms and all modifiers other than the armature modifier should be applied before exporting. These limitations will be handled automatically in a future release.
