@@ -30,3 +30,5 @@ Materials cannot be edited in any way due to materials being linked to compiled 
 Skeleton edits are not supported like transforming, adding, or deleting bones.
 
 Meshes should be split by material since meshes can only have a single material in game.
+
+The game has a currently unknown limit on the number of unique skin weights for a model. If a model does not animate properly in game and has many vertices, reduce the number of unique weights in Blender by limiting totals, cleaning small weights, or quantizing the weights.
