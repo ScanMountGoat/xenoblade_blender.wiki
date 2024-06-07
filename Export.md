@@ -29,4 +29,4 @@ Materials cannot be edited in any way due to materials being linked to compiled 
 
 Skeleton edits are not supported like transforming, adding, or deleting bones.
 
-Meshes should be split by material since meshes can only have a single material in game. All meshes should consist only of triangles.
+Meshes should be split by material since meshes can only have a single material in game.
