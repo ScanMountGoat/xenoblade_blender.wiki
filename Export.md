@@ -3,7 +3,7 @@ Exports the currently selected armature and meshes as a .wimdo model.
 
 The path for the original .wimdo model is required to allow for preserving model data that can't be generated yet on export. Newer versions of the addon store the path used for importing in an `original_wimdo` custom property for the armature on import to avoid needing to specify it for each export operation.
 
-Xenoblade 3 models should enable _speff mesh export to support the transition wipe effect used on the character menu and for certain transformations. Enabling this setting will have no impact on models for other games.
+Xenoblade 3 models should enable _speff mesh export to support the transition wipe effect used on the character menu and for certain transformations. Enabling this setting will have no impact on models for other games. Mesh and material names should have the correct index prefix from the original wimdo for this feature to work properly.
 
 ### Useful Tools
 Edit the model textures in the .wimdo model using [xc3_tex](https://github.com/ScanMountGoat/xc3_lib/releases). See the material node groups in Blender for which channels of each texture are used for outputs like specular or metallic.
