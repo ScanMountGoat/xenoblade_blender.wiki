@@ -33,4 +33,4 @@ Meshes should be split by material since meshes can only have a single material 
 
 The additional vertex data required for outlines is not being generated. Outlines will not render in game even if the necessary outline meshes and materials are present.
 
-The game has a currently unknown limit on the number of unique skin weights for a model. If a model does not animate properly in game and has many vertices, reduce the number of unique weights in Blender by limiting totals, cleaning small weights, or quantizing the weights. In game models typically use 100 quantization steps between 0.0 and 1.0 for skin weights.
+The game has a currently unknown limit on the number of unique skin weights for a model. If a model does not animate properly in game and has many vertices, reduce the number of unique weights in Blender by weighting more vertices to a single bone, limiting totals, cleaning small weights, or quantizing the weights. In game models typically use 100 steps between 0.0 and 1.0 for skin weights for 2 decimal places of precision.
