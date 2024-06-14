@@ -19,6 +19,9 @@ Blender meshes are assigned the index of the original mesh in the .wimdo model o
 ### Material Naming
 Materials should have the index of the original material like "0.body" instead of "body". Materials that do not have an index prefix may select the wrong original material on export. The material assigned to each mesh must match one of the materials in the original model.
 
+### Attribute Naming
+All UV and color attribute names must match one of the in game attribute names. For meshes with only a single UV and color attribute, rename the UV attribute to "TexCoord0" and the color attribute to "VertexColor" in the object data properties. Any attributes required by the shaders in game that are missing in Blender will have default values assigned when exporting.
+
 ### Updating Models
 Updating a model export to use a newer version xenoblade_blender version will typically only require updating the addon and then exporting the scene again. If the Blender scene has been lost or is no longer compatible with the latest addon version, import the exported wimdo with the latest version and export again using the wimdo export file as the original wimdo path. This will preserve as much of the data as possible while still applying any new improvements or fixes from the latest version of the addon. Make sure the original .arc or .chr file is in the same folder.
 
