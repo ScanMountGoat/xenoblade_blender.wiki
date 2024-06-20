@@ -17,7 +17,10 @@ The model format has a limit of 4 weights per vertex. This can be enforced in Bl
 Blender meshes are assigned the index of the original mesh in the .wimdo model on import. The addon uses these indices to assign undocumented fields from the original mesh at that index on export. This can reduce the risk of crashes in game after exporting. The values after the prefix like the material name are ignored, so names like "0" are equivalent to "0.body" for exporting. If presering the original mesh values is not desired, simply delete the prefix from the mesh name in Blender to use default values for mesh flags. 
 
 ### Material Naming
-Materials should have the index of the original material like "0.body" instead of "body". Materials that do not have an index prefix may select the wrong original material on export. The material assigned to each mesh must match one of the materials in the original model.
+Materials should have the index of the original material like "0.body" instead of "body". Materials that do not have an index prefix will attempt to select the first original material with a matching name. Materials with an appropriate index prefix but a new name like "0.new material" will add a new material that uses the material at index 0 as a base.
+
+### Image Texture Naming
+Image textures should have the index prefix for the original texture similar to xc3_tex like "bl000101.0.texture". The index is needed for editing the assigned textures in materials. Each image texture node also has an index like "0" or "3" to indicate its index within the material.
 
 ### Attribute Naming
 All UV and color attribute names must match one of the in game attribute names. For meshes with only a single UV and color attribute, rename the UV attribute to "TexCoord0" and the color attribute to "VertexColor" in the object data properties. Any attributes required by the shaders in game that are missing in Blender will have default values assigned when exporting.
@@ -28,7 +31,7 @@ Updating a model export to use a newer version xenoblade_blender version will ty
 ### Limitations
 This feature is experimental and may not work properly for all models. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
 
-- Materials cannot be edited in any way due to materials being linked to compiled shader code. Each mesh in Blender should have an assigned material with the name of an existing material from the imported model.
+- Material editing is limited to changing material assignments are adding new materials.
 - Skeleton edits are not supported like transforming, adding, or deleting bones.
 - Meshes should be split by material since meshes can only have a single material in game.
 - The additional vertex data required for outlines is not being generated. Outlines will not render in game even if the necessary outline meshes and materials are present.
