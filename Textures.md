@@ -3,3 +3,5 @@ Importing provides the option to either use packed images in the Blender file or
 
 ## Editing Textures
 xenoblade_blender currently does not provide any way to edit textures. Edit the model textures for wimdo models using [xc3_tex](https://github.com/ScanMountGoat/xc3_lib/releases). See the [README](https://github.com/ScanMountGoat/xc3_lib/tree/main/xc3_tex) for usage information.
+
+xenoblade_blender will use the textures from the original wimdo file when exporting. Texture edits will need to be applied again after exporting.
