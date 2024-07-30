@@ -29,7 +29,9 @@ All UV and color attribute names must match one of the in game attribute names. 
 Updating a model export to use a newer version xenoblade_blender version will typically only require updating the addon and then exporting the scene again. If the Blender scene has been lost or is no longer compatible with the latest addon version, import the exported wimdo with the latest version and export again using the unmodified in game wimdo as the original wimdo path. This will preserve as much of the data as possible. Make sure the original .arc or .chr file is in the same folder. Texture edits will need to be applied to the exported model again using xc3_tex.
 
 ### Outlines
-Importing the model with outlines enabled to easily preserve existing outline data. Any mesh with the solidify modifier and a valid original mesh index will attempt to generate an outline mesh. For example, a mesh named "1.material" will find the original outline mesh used for the mesh at index 1 in the original wimdo. Outline materials do not use textures, so the assigned material in Blender does not affect outline generation. The generated outline mesh will use the original outline mesh flags and material.
+Importing the model with outlines enabled to easily preserve existing outline data. Any mesh with the solidify modifier and a valid original mesh index will attempt to generate an outline mesh. For example, a mesh named "1.material" will find the original outline mesh used for the mesh at index 1 in the original wimdo. If the original mesh does not have an outline mesh in the original wimdo, no outline mesh will be generated. 
+
+Outline materials do not use textures, so the assigned material in Blender does not affect outline mesh generation. The generated outline mesh will use the original outline mesh flags and material.
 
 The RGB components of the "OutlineVertexColor" attribute control the outline color. The outline width hasn't been fully researched in game but seems to depend on vertex color alpha. See existing imported models for reference. Meshes that do not have the "OutlineVertexColor" attribute will use a default attribute value on export.
 
