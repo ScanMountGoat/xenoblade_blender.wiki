@@ -26,6 +26,8 @@ Image textures should have the index prefix for the original texture similar to 
 All UV and color attribute names must match one of the in game attribute names. For meshes with only a single UV and color attribute, rename the UV attribute to "TexCoord0" and the color attribute to "VertexColor" in the object data properties. Any attributes required by the shaders in game that are missing in Blender will have default values assigned when exporting.
 
 ### Updating Models
+There is no guarantee that Blender scenes will be fully compatible with a new release of the addon. For example, scenes using addon version 0.8.0 may not support all the new features in 0.9.0 when exporting. Patch releases like 0.11.0 to 0.11.1 are more likely be compatible without requiring any changes to the Blender scene.
+
 Updating a model export to use a newer version xenoblade_blender version will typically only require updating the addon and then exporting the scene again. If the Blender scene has been lost or is no longer compatible with the latest addon version, import the exported wimdo with the latest version and export again using the unmodified in game wimdo as the original wimdo path. This will preserve as much of the data as possible. Make sure the original .arc or .chr file is in the same folder. Texture edits will need to be applied to the exported model again using xc3_tex.
 
 ### Outlines
