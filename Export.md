@@ -35,7 +35,7 @@ Importing the model with outlines enabled to easily preserve existing outline da
 
 Outline materials do not use textures, so the assigned material in Blender does not affect outline mesh generation. Outline material names are not always the original material name with "_outline" on the end, so only the original mesh index is used.
 
-The RGB components of the "OutlineVertexColor" attribute control the outline color. The outline width hasn't been fully researched in game but seems to depend on vertex color alpha. See existing imported models for reference. Meshes that do not have the "OutlineVertexColor" attribute will use a default attribute value on export.
+The RGB components of the "OutlineVertexColor" color attribute control the outline color. Outline thickness depends on the "OutlineThickness" vertex group values. These values can be edited in weight paint mode. Use the Material Preview or Rendered view mode to see the outline thickness in the viewport. Meshes that do not have the "OutlineThickness" vertex group will use the alpha of the "OutlineVertexColor" color attribute as a fallback if the vertex group is not present.
 
 ### Limitations
 This feature is experimental and may not work properly for all models. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
