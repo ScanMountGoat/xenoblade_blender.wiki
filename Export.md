@@ -5,6 +5,8 @@ The path for the original .wimdo model is required to allow for preserving model
 
 Xenoblade 3 models should enable _speff mesh export to support the transition wipe effect used on the character menu and for certain transformations. Enabling this setting will have no impact on models for other games. Mesh and material names should have the correct index prefix from the original wimdo for this feature to work properly.
 
+Enabling Export Images will convert the images for any of the assigned image texture nodes that use the appropriate naming conventions. See the naming conventions for textures below for details. Specifying an Image Folder will instead replace textures with the appropriate naming conventions in the given folder. Any format supported by Blender will work like PNG, TIFF, or JPEG. Uncompressed formats will be encoded to match the format and mipmap count of the texture index they are replacing in the original wimdo. Image data from DDS files will be copied as is without any additional encoding or conversions. This allows for using a folder of DDS images exported by xc3_tex.
+
 ### Useful Tools
 Edit the model textures in the .wimdo model using [xc3_tex](https://github.com/ScanMountGoat/xc3_lib/releases). See the material node groups in Blender for which channels of each texture are used for outputs like specular or metallic.
 
@@ -45,3 +47,4 @@ This feature is experimental and may not work properly for all models. Please me
 - Meshes should be split by material since meshes can only have a single material in game.
 - Generating _speff meshes and materials for Xenoblade 3 won't always work properly when adding new meshes even if the correct naming conventions are used. Proper _speff material generation is being researched for a future release.
 - The shaders in game have a hardcoded limit on the number of unique skin weights for a model. Models that would exceed the unique weight limit will raise an error when exporting. Reduce the number of unique weights in Blender by weighting more vertices to a single bone, limiting totals, cleaning small weights, or quantizing the weights. In game models typically use 100 steps between 0.0 and 1.0 for skin weights for 2 decimal places of precision.
+- Textures cannot be added within Blender or from an external folder. Use xc3_tex to add textures if needed.
