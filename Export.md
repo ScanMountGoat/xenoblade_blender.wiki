@@ -27,7 +27,10 @@ Blender meshes are assigned the index of the original mesh in the .wimdo model o
 Materials should have the index of the original material like "0.body" instead of "body". Materials that do not have an index prefix will attempt to select the first original material with a matching name. Materials with an appropriate index prefix but a new name like "0.new material" will add a new material that uses the material at index 0 as a base.
 
 ### Image Texture Naming
-Image textures should have the index prefix for the original texture similar to xc3_tex like "bl000101.0.texture". The index is needed for editing the assigned textures in materials. Each image texture material node also has an index like "0" or "3" to indicate its index within the material. Unconnected image texture nodes still affect texture assignments on export as long as they have an appropriate index label.
+Image textures should have the index prefix for the original texture similar to xc3_tex like "bl000101.0.texture". The index is needed for editing the assigned textures in materials. The name and prefix are both optional. If the index is not included, the image texture name will be searched in the original wimdo textures to determine the index. Names like "bl000101.0.BL000101_COL", "0.BL000101_COL", and "BL000101_COL" are equivalent as long as the original wimdo has a texture named "BL000101_COL".
+
+### Image Texture Material Node Naming
+Each image texture material node also has an index for its label like "0" or "3" to indicate its index within the material. Unconnected image texture nodes still affect texture assignments on export as long as they have an appropriate index label.
 
 ### Attribute Naming
 All UV and color attribute names must match one of the in game attribute names. For meshes with only a single UV and color attribute, rename the UV attribute to "TexCoord0" and the color attribute to "VertexColor" in the object data properties. Any attributes required by the shaders in game that are missing in Blender will have default values assigned when exporting.
