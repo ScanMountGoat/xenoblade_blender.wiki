@@ -48,11 +48,10 @@ Outline materials do not use textures, so the assigned material in Blender does 
 The RGB components of the "OutlineVertexColor" color attribute control the outline color. Outline thickness depends on the "OutlineThickness" vertex group values. These values can be edited in weight paint mode. Use the Material Preview or Rendered view mode to see the outline thickness in the viewport. Meshes that do not have the "OutlineThickness" vertex group will use the alpha of the "OutlineVertexColor" color attribute as a fallback if the vertex group is not present.
 
 ### Limitations
-This feature is experimental and may not work properly for all models. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
+Exporting is still experimental and may not work properly for all models. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
 
 - Material editing is limited to changing material assignments are adding new materials.
 - Skeleton edits are not supported like transforming, adding, or deleting bones.
 - Meshes should be split by material since meshes can only have a single material in game.
 - Generating _speff meshes and materials for Xenoblade 3 won't always work properly when adding new meshes even if the correct naming conventions are used. Proper _speff material generation is being researched for a future release.
 - The shaders in game have a hardcoded limit on the number of unique skin weights for a model. Models that would exceed the unique weight limit will raise an error when exporting. Reduce the number of unique weights in Blender by weighting more vertices to a single bone, limiting totals, cleaning small weights, or quantizing the weights. In game models typically use 100 steps between 0.0 and 1.0 for skin weights for 2 decimal places of precision.
-- Textures cannot be added beyond the existing texture count from Blender or from an external folder. Use xc3_tex to add textures if needed.
