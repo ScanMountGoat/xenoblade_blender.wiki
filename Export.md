@@ -36,7 +36,7 @@ Each image texture material node also has an index for its label like "0" or "3"
 
 Only numbered image texture nodes will affect texture assignments. Global textures like "gTResidentTex09" are hardcoded in the shader, so reassigning these textures in Blender will not affect exports.
 
-When adding new textures, make sure the texture is assigned to one of the numbered image texture nodes.
+When adding a new texture not present in the original wimdo, make sure the new texture is assigned to one of the numbered image texture nodes.
 
 ### Attribute Naming
 All UV and color attribute names must match one of the in game attribute names. For meshes with only a single UV and color attribute, rename the UV attribute to "TexCoord0" and the color attribute to "VertexColor" in the object data properties. Any attributes required by the shaders in game that are missing in Blender will have default values assigned when exporting.
