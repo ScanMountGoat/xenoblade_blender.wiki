@@ -29,8 +29,14 @@ Materials should have the index of the original material like "0.body" instead o
 ### Image Texture Naming
 Image textures should have the index prefix for the original texture similar to xc3_tex like "bl000101.0.texture". The index is needed for editing the assigned textures in materials. The name and prefix are both optional. If the index is not included, the image texture name will be searched in the original wimdo textures to determine the index. Names like "bl000101.0.BL000101_COL", "0.BL000101_COL", and "BL000101_COL" are equivalent as long as the original wimdo has a texture named "BL000101_COL".
 
+Added textures should have consecutive indices starting with one more than the highest original texture index. For example, Pyra's model (model/bl/bl000101.wimdo) has 34 textures and "bl000101.33.temp0000" as the last texture. Additional textures should have a names like "bl000101.34.new_texture_1" and "bl000101.35.new_texture_2".
+
 ### Image Texture Material Node Naming
-Each image texture material node also has an index for its label like "0" or "3" to indicate its index within the material. Unconnected image texture nodes still affect texture assignments on export as long as they have an appropriate index label.
+Each image texture material node also has an index for its label like "0" or "3" to indicate its index within the material. Unconnected image texture nodes still affect texture assignments on export as long as they have an appropriate index label. 
+
+Only numbered image texture nodes will affect texture assignments. Global textures like "gTResidentTex09" are hardcoded in the shader, so reassigning these textures in Blender will not affect exports.
+
+When adding new textures, make sure the texture is assigned to one of the numbered image texture nodes.
 
 ### Attribute Naming
 All UV and color attribute names must match one of the in game attribute names. For meshes with only a single UV and color attribute, rename the UV attribute to "TexCoord0" and the color attribute to "VertexColor" in the object data properties. Any attributes required by the shaders in game that are missing in Blender will have default values assigned when exporting.
