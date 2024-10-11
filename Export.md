@@ -53,7 +53,7 @@ Outline materials do not use textures, so the assigned material in Blender does 
 
 The RGB components of the "OutlineVertexColor" color attribute control the outline color. Outline thickness depends on the "OutlineThickness" vertex group values. These values can be edited in weight paint mode. Use the Material Preview or Rendered view mode to see the outline thickness in the viewport. Meshes that do not have the "OutlineThickness" vertex group will use the alpha of the "OutlineVertexColor" color attribute as a fallback if the vertex group is not present.
 
-## Toon Gradients
+### Toon Gradients
 Toon shaders for Xenoblade 1 DE, Xenoblade 2, and Xenoblade 3 select a shading gradient from one of the 256 rows of `monolib/shader/toon_grad.witex`. Editing the value for the "Toon Gradient Row" node will edit the selected gradient applied on export. This will only affect materials with an original wimdo material that uses toon shading. 
 
 The gradient texture will be loaded from the `monolib/shader` folder on import if present in the wimdo path to see the effect of the selected gradient in Blender. When viewing this texture in an image editor, make sure that the vertical orientation and desired row matches the conventions of the generated material nodes in Blender.
