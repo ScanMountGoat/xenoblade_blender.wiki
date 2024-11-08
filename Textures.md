@@ -1,5 +1,7 @@
 ## Packed vs Unpacked
-Importing provides the option to either use packed images in the Blender file or export the images to an external folder. Use the packed option to make the Blender file easier to share with others. Packed textures use more memory and will import slower. For stages, it's strongly recommended to leave image packing unchecked and specify a folder to generate PNG image files. Saving images to a folder will use less memory and import much faster due to Blender needing to create fewer copies of the image data.
+Importing provides the option to either use packed images in the Blender file or export the images to an external folder. Use the packed option to make the Blender file easier to share with others. Packed textures use more memory and will import slower. 
+
+For stages, it's strongly recommended to leave image packing unchecked and specify a folder to generate PNG image files. Saving images to a folder will use less memory and import much faster due to Blender needing to create fewer copies of the image data.
 
 ## Editing Textures
 xenoblade_blender supports exporting textures from the current scene or any supported image format from a specified folder. Image textures must use the expected naming conventions to correctly determine the texture to add or replace.
