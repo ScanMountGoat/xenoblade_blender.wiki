@@ -20,6 +20,9 @@ Use [xc3_viewer](https://github.com/ScanMountGoat/xc3_lib/releases) for quickly 
 ### Skin Weights
 The model format has a limit of 4 weights per vertex. This can be enforced in Blender using Mesh > Weights > Limit Total in Edit Mode. Weights will be normalized on export, so there is no need to normalize weights within Blender.
 
+### Vertex Groups
+Blender assigns vertex skin weights to meshes using vertex groups. In game models weight vertices to a list of bones defined in the wimdo. This list may not always include all of the bones in the skeleton. Any vertex groups with bones not found in the wimdo bone list will be skipped and generate a warning on export.
+
 ### Mesh Naming
 Blender meshes are assigned the index of the original mesh in the .wimdo model on import. The addon uses these indices to assign undocumented fields from the original mesh at that index on export. This can reduce the risk of crashes in game after exporting. The values after the prefix like the material name are ignored, so names like "0" are equivalent to "0.body" for exporting. If preserving the original mesh values is not desired, simply delete the prefix from the mesh name in Blender to use default values for mesh flags. 
 
