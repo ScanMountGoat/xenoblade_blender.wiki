@@ -64,7 +64,7 @@ The gradient texture will be loaded from the `monolib/shader` folder on import i
 ### Limitations
 Exporting is still experimental and may not work properly for all models. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
 
-- Material editing is limited to changing material assignments are adding new materials.
+- Material editing is limited to changing material assignments or adding new materials.
 - Skeleton edits are not supported like transforming, adding, or deleting bones.
 - Meshes should be split by material since meshes can only have a single material in game.
 - Generating _speff meshes and materials for Xenoblade 3 won't always work properly when adding new meshes even if the correct naming conventions are used. Proper _speff material generation is being researched for a future release.
