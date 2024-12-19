@@ -10,6 +10,6 @@ Textures can also be extracted and edited using [xc3_tex](https://github.com/Sca
 
 These options enable a number of texture editing workflows with a variety of image editing programs. One such workflow tested on Blender 4.3 is described below.
 * Import the model with images unpacked and specify an image folder.
-* Make sure images are unpacked in the Blender file with File > External Resources > Unpack Resources > Use Files in Original Location
-* Edit the PNG images an image editor and reload in Blender as necessary.
+* Make sure images are unpacked in the Blender file with File > External Resources > Unpack Resources > Use Files in Original Location and save.
+* Edit the PNG images an image editor and reload in Blender as necessary by reloading the image or opening the Blend again.
 * Enable image export when exporting. Specifying an image folder is not necessary since Blender is referencing the external texture files.
