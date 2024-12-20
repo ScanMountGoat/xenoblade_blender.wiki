@@ -9,3 +9,6 @@ Import all the models from a .wismhd file. The corresponding .wismda file should
 
 ## Xenoblade Model (.camdo)
 Import all models from all of the selected Xenoblade Chronicles X .camdo files. The corresponding .casmt and .hkt files should be in the same folder to properly import textures and bones.
+
+## Xenoblade Collisions (.idcm/.wiidcm)
+Import all collision meshes from all of the selected .wiidcm or .idcm files.
