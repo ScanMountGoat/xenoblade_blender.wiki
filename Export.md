@@ -8,9 +8,11 @@ The path for the original .wimdo model is required to allow for preserving model
 Xenoblade 3 models should enable _speff mesh export to support the transition wipe effect used on the character menu and for certain transformations. Enabling this setting will have no impact on models for other games. Mesh and material names should have the correct index prefix from the original wimdo for this feature to work properly.
 
 ### Image Export
-Enabling Export Images will convert the images for any of the assigned image texture nodes that use the appropriate naming conventions. See the naming conventions for textures below for details. Both packed and unpacked textures will be exported as long as they are used for an image texture node.
+Enabling Export Images will convert the images for any of the assigned image texture nodes that use the appropriate naming conventions. See the naming conventions for textures below for details. Both packed and unpacked textures will be exported as long as they are used for an image texture node. 
 
-Specifying an Image Folder will instead replace textures with the appropriate naming conventions in the given folder. Any format supported by Blender will work like PNG, TIFF, or JPEG. Uncompressed formats will be encoded to match the format and mipmap count of the texture index they are replacing in the original wimdo. Image data from DDS files will be copied as is without any additional encoding or conversions. This allows for using a folder of DDS images exported by xc3_tex.
+Only edits to material textures like "bl000101.0.BL000101_COL" will be applied on export. Editing global textures like "gTResidentTex09" will have no affect since they aren't stored with the model. Global textures in the `monolib/shader` folder can be edited with [xc3_tex](https://github.com/ScanMountGoat/xc3_lib/releases), but this will affect all models in game that reference those textures.
+
+Specifying an Image Folder will instead replace textures with the appropriate naming conventions in the given folder. Any format supported by Blender will work like PNG, TIFF, or JPEG. Uncompressed formats will be encoded to match the format and mipmap count of the texture index they are replacing in the original wimdo. Image data from DDS files will be copied as is without any additional encoding or conversions. This allows for using a folder of DDS images exported by [xc3_tex](https://github.com/ScanMountGoat/xc3_lib/releases).
 
 ### Useful Tools
 Edit the model textures in the .wimdo model using [xc3_tex](https://github.com/ScanMountGoat/xc3_lib/releases). See the material node groups in Blender for which channels of each texture are used for outputs like specular or metallic.
