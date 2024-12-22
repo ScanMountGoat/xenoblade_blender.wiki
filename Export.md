@@ -8,7 +8,7 @@ The path for the original .wimdo model is required to allow for preserving model
 Xenoblade 3 models should enable _speff mesh export to support the transition wipe effect used on the character menu and for certain transformations. Enabling this setting will have no impact on models for other games. Mesh and material names should have the correct index prefix from the original wimdo for this feature to work properly.
 
 ### Image Export
-Enabling Export Images will convert the images for any of the assigned image texture nodes that use the appropriate naming conventions. See the naming conventions for textures below for details. Both packed and unpacked textures will be exported as long as they are used for an image texture node. 
+Enabling Export Images will convert the images for any of the assigned image texture nodes that use the appropriate [naming conventions](#image-texture-naming). Both packed and unpacked textures will be exported as long as they are used for an image texture node. 
 
 Only edits to material textures like "bl000101.0.BL000101_COL" will be applied on export. Editing global textures like "gTResidentTex09" will have no affect since they aren't stored with the model. Global textures in the `monolib/shader` folder can be edited with [xc3_tex](https://github.com/ScanMountGoat/xc3_lib/releases), but this will affect all models in game that reference those textures.
 
