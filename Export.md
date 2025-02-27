@@ -1,8 +1,10 @@
 ## Xenoblade Model (.wimdo)
 Exports the currently selected armature and meshes as a .wimdo model. 
 
+This will also generate a corresponding .wismt file in the same folder. Any `chr/tex/nx` textures will be packed into the .wismt to avoid conflicts with other models.
+
 ### Original Wimdo
-The path for the original .wimdo model is required to allow for preserving model data that can't be generated yet on export. Newer versions of the addon store the path used for importing in an `original_wimdo` custom property for the armature on import to avoid needing to specify it for each export operation.
+The path for the original .wimdo model is required for preserving data that can't be recreated on export. The addon assigns the path used for importing to an `original_wimdo` custom property on the armature to avoid needing to specify it for each export operation.
 
 ### _speff Meshes
 Xenoblade 3 models should enable _speff mesh export to support the transition wipe effect used on the character menu and for certain transformations. Enabling this setting will have no impact on models for other games. Mesh and material names should have the correct index prefix from the original wimdo for this feature to work properly.
