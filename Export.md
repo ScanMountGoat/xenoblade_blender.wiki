@@ -42,9 +42,9 @@ Image textures should have the index prefix for the original texture similar to 
 Added textures should have consecutive indices starting with one more than the highest original texture index. For example, Pyra's model (model/bl/bl000101.wimdo) has 34 textures and "bl000101.33.temp0000" as the last texture. Additional textures should have a names like "bl000101.34.new_texture_1" and "bl000101.35.new_texture_2".
 
 ### Image Texture Material Node Naming
-Each image texture material node also has an index for its label like "0" or "3" to indicate its index within the material. Unconnected image texture nodes still affect texture assignments on export as long as they have an appropriate index label. 
+Image texture material nodes with with labels like "s0" or "s3" refer to a texture in the material. Node labels like "0" or "3" from previous addon versions are also supported. Unconnected image texture nodes still affect texture assignments on export as long as they have an appropriate index label. 
 
-Only numbered image texture nodes will affect texture assignments. Global textures like "gTResidentTex09" are hardcoded in the shader, so reassigning these textures in Blender will not affect exports.
+Only image texture nodes referring to material textures will affect texture assignments. Global textures like "gTResidentTex09" are hardcoded in the shader, so reassigning these textures in Blender will not affect exports.
 
 When adding a new texture not present in the original wimdo, make sure the new texture is assigned to one of the numbered image texture nodes.
 
