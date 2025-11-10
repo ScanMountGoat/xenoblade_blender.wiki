@@ -68,6 +68,9 @@ Toon shaders for Xenoblade 1 DE, Xenoblade 2, and Xenoblade 3 select a shading g
 
 The gradient texture will be loaded from the `monolib/shader` folder on import if present in the wimdo path to see the effect of the selected gradient in Blender. When viewing this texture in an image editor, make sure that the vertical orientation and desired row matches the conventions of the generated material nodes in Blender.
 
+### Fur Shells
+Some materials for Xenoblade 1 DE, Xenoblade 2, and Xenoblade 3 recreate the look of fur using scaled copies of the original mesh. See [fur](https://scanmountgoat.github.io/xenoblade-rendering-research/fur.html) on the rendering website for details. Any Blender meshes with the "FurShellGeometryNodes" geometry nodes modifier will attempt to set fur shell parameters on export. Each parameter on the node group edits a corresponding parameter for the in game fur rendering. Exporting a mesh with this modifier that does not support fur rendering in the original material will trigger an error.
+
 ### Limitations
 Exporting is still experimental and may not work properly for all models. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
 
