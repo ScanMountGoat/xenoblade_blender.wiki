@@ -19,11 +19,6 @@ Only edits to material textures like "bl000101.0.BL000101_COL" will be applied o
 
 Specifying an Image Folder will instead replace textures with the appropriate naming conventions in the given folder. Any format supported by Blender will work like PNG, TIFF, or JPEG. Uncompressed formats will be encoded to match the format and mipmap count of the texture index they are replacing in the original wimdo. Image data from DDS files will be copied as is without any additional encoding or conversions. This allows for using a folder of DDS images exported by [xc3_tex](https://github.com/ScanMountGoat/xc3_lib/releases).
 
-### Useful Tools
-Edit the model textures in the .wimdo model using [xc3_tex](https://github.com/ScanMountGoat/xc3_lib/releases). See the material node groups in Blender for which channels of each texture are used for outputs like specular or metallic.
-
-Use [xc3_viewer](https://github.com/ScanMountGoat/xc3_lib/releases) for quickly previewing models before testing in game. Make sure to set the appropriate shader database to preview material texture assignments.
-
 ### Skin Weights
 The model format has a limit of 4 weights per vertex. This can be enforced in Blender using Mesh > Weights > Limit Total in Edit Mode. Weights will be normalized on export, so there is no need to normalize weights within Blender.
 
