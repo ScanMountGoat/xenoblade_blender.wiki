@@ -1,5 +1,7 @@
 ## Xenoblade Animation (.mot)
-Import all animations from the selected .mot file. Import the wimdo model first and make sure the armature is selected. A separate action will be created for all the file's animations. The action can be selected by selecting the armature and then choosing an action from the dropdown in the Action Editor.
+Import all animations from the selected .mot file. Import the wimdo model first and make sure the armature is selected. 
+
+A separate action will be created for all the file's animations. The action can be selected by selecting the armature and then choosing an action from the dropdown in the Action Editor.
 
 ## Xenoblade Model (.wimdo)
 Import all models from all of the selected .wimdo files. The corresponding .wismt and .chr or .arc files should be in the same folder. The .wimdo file should be in a fully extracted game dump to properly load high resolution textures from the `chr/tex` folder.
