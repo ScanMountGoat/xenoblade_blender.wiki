@@ -4,7 +4,7 @@ Exports the currently selected armature and meshes as a .wimdo model.
 This will also generate a corresponding .wismt file in the same folder. Any `chr/tex/nx` textures will be packed into the .wismt to avoid conflicts with other models.
 
 > [!NOTE]
-> Exporting Xenoblade Chronicles X Definitive Edition wimdo models is not currently supported and will result in an error.
+> Exporting Xenoblade Chronicles X Definitive Edition wimdo models is still experimental. There will be bugs! Please post the name of the original wimdo file when making an an [issue](https://github.com/ScanMountGoat/xenoblade_blender/issues) to help with reproducing issues.
 
 ### Original Wimdo
 The path for the original .wimdo model is required for preserving data that can't be recreated on export. The addon assigns the path used for importing to an `original_wimdo` custom property on the armature to avoid needing to specify it for each export operation.
