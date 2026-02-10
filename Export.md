@@ -77,7 +77,8 @@ Some materials for Xenoblade 1 DE, Xenoblade 2, and Xenoblade 3 recreate the loo
 ### Limitations
 Exporting is still experimental and may not work properly for all models. Please mention the file path of the original .wimdo file when reporting issues to aid in debugging.
 
-- Materials must reference a material from the original wimdo to fill in values not editable in Blender. Using materials from multiple wimdo models is not supported.
+- Materials must reference a material from the original wimdo to fill in values not editable in Blender.
+- Using materials from multiple wimdo models is not supported.
 - Skeleton edits are not supported like transforming, adding, or deleting bones.
 - Meshes should be split by material since meshes can only have a single material in game.
 - Generating _speff meshes and materials for Xenoblade 3 won't always work properly when adding new meshes even if the correct naming conventions are used. Proper _speff material generation is being researched for a future release.
