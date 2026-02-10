@@ -43,6 +43,9 @@ Only image texture nodes referring to material textures will affect texture assi
 
 When adding a new texture not present in the original wimdo, make sure the new texture is assigned to one of the numbered image texture nodes.
 
+### Alpha Test Material Node
+An image texture material node with the "AlphaTest" label controls the texture used for alpha testing. Alpha testing uses "clipped" or "cutout" transparency with a sharp transition between fully opaque and fully transparent. Adding an image texture node with the "AlphaTest" label will enable alpha testing in game even if the material did not originally have alpha testing. If the alpha output of the image node is connected to any other node, the material will use the alpha channel in game for alpha testing. If the alpha output is not connected, the red channel will be used instead. No other color channels are supported due to file format limitations.
+
 ### Attribute Naming
 All UV and color attribute names must match one of the in game attribute names. For meshes with only a single UV and color attribute, rename the UV attribute to "TexCoord0" and the color attribute to "VertexColor" in the object data properties. Any attributes required by the shaders in game that are missing in Blender will have default values assigned when exporting.
 
