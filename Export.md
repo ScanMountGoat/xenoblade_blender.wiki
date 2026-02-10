@@ -19,6 +19,13 @@ Only edits to material textures like "bl000101.0.BL000101_COL" will be applied o
 
 Specifying an Image Folder will instead replace textures with the appropriate naming conventions in the given folder. Any format supported by Blender will work like PNG, TIFF, or JPEG. Uncompressed formats will be encoded to match the format and mipmap count of the texture index they are replacing in the original wimdo. Image data from DDS files will be copied as is without any additional encoding or conversions. This allows for using a folder of DDS images exported by [xc3_tex](https://github.com/ScanMountGoat/xc3_lib/releases).
 
+### Image Texture Naming
+Image names with the xc3_tex name format "file.index.name" like "bl000101.0.texture" replace the texture at the specified index.
+
+The file and name are both optional if the index is included like "bl000101.0.BL000101_COL", "0.BL000101_COL", or "0". Names without the file and index like "BL000101_COL" replace the original texture with a matching name if found.
+
+Added textures should have consecutive indices starting with one more than the highest original texture index. For example, Pyra's model (model/bl/bl000101.wimdo) has 34 textures and "bl000101.33.temp0000" as the last texture. Additional textures should have a names like "bl000101.34.new_texture_1" and "bl000101.35.new_texture_2".
+
 ### Skin Weights
 The model format has a limit of 4 weights per vertex. This can be enforced in Blender using Mesh > Weights > Limit Total in Edit Mode. Weights will be normalized on export, so there is no need to normalize weights within Blender.
 
@@ -30,11 +37,6 @@ Blender meshes are assigned the index of the original mesh in the .wimdo model o
 
 ### Material Naming
 Materials should have the index of the original material like "0.body" instead of "body". Materials that do not have an index prefix will attempt to select the first original material with a matching name. Materials with an appropriate index prefix but a new name like "0.new material" will add a new material that uses the material at index 0 as a base.
-
-### Image Texture Naming
-Image textures should have the index prefix for the original texture similar to xc3_tex like "bl000101.0.texture". The index is needed for editing the assigned textures in materials. The name and prefix are both optional. If the index is not included, the image texture name will be searched in the original wimdo textures to determine the index. Names like "bl000101.0.BL000101_COL", "0.BL000101_COL", and "BL000101_COL" are equivalent as long as the original wimdo has a texture named "BL000101_COL".
-
-Added textures should have consecutive indices starting with one more than the highest original texture index. For example, Pyra's model (model/bl/bl000101.wimdo) has 34 textures and "bl000101.33.temp0000" as the last texture. Additional textures should have a names like "bl000101.34.new_texture_1" and "bl000101.35.new_texture_2".
 
 ### Image Texture Material Node Naming
 Image texture material nodes with with labels like "s0" or "s3" refer to a texture in the material. Node labels like "0" or "3" from previous addon versions are also supported. Unconnected image texture nodes still affect texture assignments on export as long as they have an appropriate index label. 
