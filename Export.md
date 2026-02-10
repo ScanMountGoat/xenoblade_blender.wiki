@@ -20,9 +20,12 @@ Only edits to material textures like "bl000101.0.BL000101_COL" will be applied o
 Specifying an Image Folder will instead replace textures with the appropriate naming conventions in the given folder. Any format supported by Blender will work like PNG, TIFF, or JPEG. Uncompressed formats will be encoded to match the format and mipmap count of the texture index they are replacing in the original wimdo. Image data from DDS files will be copied as is without any additional encoding or conversions. This allows for using a folder of DDS images exported by [xc3_tex](https://github.com/ScanMountGoat/xc3_lib/releases).
 
 ### Image Texture Naming
-Image names with the xc3_tex name format "file.index.name" like "bl000101.0.texture" replace the texture at the specified index.
-
-The file and name are both optional if the index is included like "bl000101.0.BL000101_COL", "0.BL000101_COL", or "0". Names without the file and index like "BL000101_COL" replace the original texture with a matching name if found.
+| Format | Example | Description |
+| --- | --- | --- |
+| "file.index.name" | "bl000101.0.texture" | Replace the texture at index |
+| "index.name" | "0.texture" | Replace the texture at index |
+| "index" | "0" | Replace the texture at index |
+| "name" | "texture" | Replace the texture with the given name if found |
 
 Added textures should have consecutive indices starting with one more than the highest original texture index. For example, Pyra's model (model/bl/bl000101.wimdo) has 34 textures and "bl000101.33.temp0000" as the last texture. Additional textures should have a names like "bl000101.34.new_texture_1" and "bl000101.35.new_texture_2".
 
