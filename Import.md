@@ -9,7 +9,7 @@ Import all models from all of the selected .wimdo files. The corresponding .wism
 ## Xenoblade Map (.wismhd)
 Import all the models from a .wismhd file. The corresponding .wismda file should be in the same folder. 
 
-Imported map objects use the `name.root_group_models_model.instance` naming convention like `ma01a.1_2_3_4.5`. This is the same convention used by [xc3_viewer](https://github.com/ScanMountGoat/xc3_lib/tree/main/xc3_viewer) and [xc3_wgpu_batch](https://github.com/ScanMountGoat/xc3_lib/tree/main/xc3_wgpu_batch). Please include the full object name when reporting any importing errors to make the issue easier to debug.
+Imported map objects use the `name.root_group_models_model.instance` naming convention like `ma01a.1_2_3_4.5`. This is the same convention used by [xc3_viewer](https://github.com/ScanMountGoat/xc3_lib/tree/main/xc3_viewer) and [xc3_wgpu_batch](https://github.com/ScanMountGoat/xc3_lib/tree/main/xc3_wgpu_batch). Please include the full object name when reporting any importing errors to make the issue easier to debug. These names are shared with xc3_lib and xenoblade_blender but may change slightly in newer releases as more models are added.
 
 Map files can use a lot of temporary memory while decoding all the image textures. Packing textures on import may increase memory usage. Specify an image folder and leave texture packing unchecked for better performance and memory usage.
 
